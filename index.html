@@ -29,11 +29,34 @@
         .footer { margin-top: 50px; text-align: center; font-size: 0.85em; color: #94a3b8; border-top: 1px solid #f1f5f9; padding-top: 25px; line-height: 1.6; }
         .info-text { font-size: 0.85em; color: #64748b; margin-top: 8px; line-height: 1.4; text-align: left; background: #ffffff; padding: 8px; border-radius: 8px; border: 1px dashed #cbd5e1; }
     </style>
+
+<style id="dorazia-theme">
+:root{color-scheme:light;--ink:#2d174a;--muted:#5d4973;--purple:#6336a6;--deep:#472275;--line:#e2d4f5;--wash:#f5effc}
+body{margin:0;padding:clamp(12px,4vw,32px);font-family:system-ui,"Malgun Gothic",sans-serif;background:linear-gradient(165deg,#eee2fa,#faf7ff 60%);color:var(--ink)}
+.container{width:100%;max-width:950px;box-sizing:border-box;margin:0 auto;padding:clamp(16px,4vw,36px);border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:0 12px 32px #45227714}
+.container h1{margin:12px 0;text-align:center;color:var(--deep);font-size:clamp(25px,5vw,38px);line-height:1.2}
+.container .desc,.container .footer{color:var(--muted)}
+.container .section-title{color:var(--deep);border-color:var(--line)}
+.container .set-card{border:1px solid var(--line);background:white;border-radius:16px;overflow:hidden}
+.container .set-header{background:#eadefa;color:var(--deep);gap:8px;flex-wrap:wrap}
+.container .exposure-tag{background:#fbf7ff;color:var(--deep)}
+.container .module-box,.container .info-text{background:var(--wash);border-color:var(--line);color:var(--ink)}
+.container .module-container{gap:12px;padding:clamp(10px,3vw,24px)}
+.container a.btn,.container a[class*="btn-"]{color:#fff;background:var(--purple);border-radius:9px}
+.container a.btn:hover,.container a[class*="btn-"]:hover{background:var(--deep);opacity:1}
+.dorazia-nav{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 18px;font-size:.9rem}
+.dorazia-nav a{padding:8px 13px;border:1px solid var(--line);border-radius:999px;color:var(--deep);background:var(--wash);text-decoration:none}
+.dorazia-nav a[aria-current="page"]{background:var(--deep);border-color:var(--deep);color:#fff}
+.container a:focus-visible{outline:3px solid #8a56cb;outline-offset:3px}
+@media(max-width:480px){.container .module-box{min-width:0;max-width:none;width:100%;flex-basis:100%}}
+</style>
 </head>
 <body>
 
 <div class="container">
     <h1>DORAZIA Streaming (MELON)</h1>
+<nav class="dorazia-nav" aria-label="음악 서비스"><a href="./" aria-current="page">멜론</a><a href="./genie.html">지니</a><a href="https://www.melon.com/artist/song.htm?artistId=3571182" target="_blank" rel="noopener noreferrer">도라도 전체 곡</a></nav>
+
     <p class="desc">
         <strong>마음을 놓치다 스마트 스트리밍 시스템</strong><br>
         상단 고정 리스트(Ver A, B, C)는 멜론의 중복 곡 등록 제한을 우회하기 위해 각각 3개로 분할되어 있습니다.<br>
